@@ -1,5 +1,3 @@
-# Variables
-
 ## Base variables
 
 **Z Offset:** This raises and lowers the rendered mesh. This does not affect UV allocation for floors.
