@@ -20,6 +20,8 @@
 
 ## UVs
 
+**Additional Floor Heights:** A float array that provides the minimum height per floor. Floor 1 will always be 0. Floor 2 will be the lowest number in this array when it has a value higher than 0. Values higher than the max nav height are not considered.
+
 **Floor Debug Material:** This is the debug material used when the Show Floor Debug bool is enabled.
 
 **Show Floor Debug:** Enable this to draw planes where the floors are separated. (This value cannot be dragged due to performance.)
