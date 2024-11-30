@@ -7,6 +7,4 @@ Welcome to the NavMeshRuntimeRender wiki!
 * The static mesh that is exported is intended to be used at the level's origin. (Location 0,0,0 and Rotation 0,0,0)
 * The class is not intended to be used in blueprints. It is intended to work as a standalone tool. Some blueprint functionality HAS been implemented though.
 
-# Hopefully this is useful to someone! :)
-
 # Given that this is my first level interaction plugin on the editor side, it is highly recommended to backup the project prior to using. No errors should arise, but safety should always be used when implementing code from an unknown source!
